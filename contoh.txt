@@ -1,0 +1,4 @@
+Halo, ini adalah file teks contoh untuk percobaan praktikum Java.
+Data ini digunakan untuk mengetes operasi baca dan tulis file.
+Semangat mengerjakan praktikum Pemrograman Lanjut!
+1234567890
